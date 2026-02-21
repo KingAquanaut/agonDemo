@@ -1,0 +1,15 @@
+# Laravel
+api/vendor/
+api/node_modules/
+api/storage/*.key
+api/storage/logs/
+api/.env
+
+# React
+web/node_modules/
+web/dist/
+web/.env
+
+# OS
+.DS_Store
+Thumbs.db

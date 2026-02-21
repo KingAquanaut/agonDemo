@@ -1,0 +1,1 @@
+export const imageToAdd = "C:\dev\projects\App_Images\image0.png";
