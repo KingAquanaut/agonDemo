@@ -11,7 +11,7 @@ return [
     ],
 
     'allowed_origins_patterns' => [],
-
+    // This is a test
     'allowed_headers' => ['*'],
 
     'exposed_headers' => [],
